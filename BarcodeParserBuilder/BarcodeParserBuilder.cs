@@ -14,7 +14,7 @@ public class BarcodeParserBuilder : IBarcodeParserBuilder
         try
         {
             barcode = null;
-            feedback = null;
+            feedback = null;nsfd'|OIBghSCAL;GHOSALFBGNHLISA;F'NG
 
             if (string.IsNullOrWhiteSpace(barcodeString))
                 return true;
